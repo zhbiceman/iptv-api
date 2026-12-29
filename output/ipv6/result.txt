@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-28 00:50:50,http://cdn5.163189.xyz/163189/cctv1$订阅源
+2026-12-30 01:44:21,http://cdn5.163189.xyz/163189/cctv1$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/cctv1$订阅源
@@ -11,6 +11,7 @@ CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
+CCTV-5,http://go.kdsvip.top/ysp/cctv5$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
@@ -48,26 +49,26 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
-广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8$订阅源
-广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8$订阅源
 贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
 河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
+河南卫视,http://go.kdsvip.top/ysp/henws$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 江西卫视,http://go.kdsvip.top/ysp/jxws$订阅源
 辽宁卫视,http://go.kdsvip.top/ysp/lnws$订阅源
 内蒙古卫视,http://go.kdsvip.top/ysp/nmgws$订阅源
 宁夏卫视,http://go.kdsvip.top/ysp/nxws$订阅源
 青海卫视,http://go.kdsvip.top/ysp/qhws$订阅源
+山东卫视,http://go.kdsvip.top/ysp/sdws$订阅源
 山西卫视,http://go.kdsvip.top/ysp/sxiws$订阅源
 陕西卫视,http://go.kdsvip.top/ysp/sxws$订阅源
 四川卫视,http://go.kdsvip.top/ysp/scws$订阅源
 三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
-三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
-三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
+三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
+三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 三沙卫视,https://hainaniptv.pages.dev/play?id=5$订阅源
 三沙卫视,https://hainaniptv.pages.dev/play?id=5$订阅源
 天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
